@@ -14,3 +14,5 @@ shutil.copytree(root/'website',out/'website',dirs_exist_ok=True)
 shutil.copy2(root/'data/processed/healthcare_workforce_v2.json',out/'data/processed/healthcare_workforce_v2.json')
 (out/'.nojekyll').touch()
 print('Built dist/: website assets and validated v2 dataset only.')
+
+shutil.copy2(root/"data/processed/work_activities_extension.json",out/"data/processed/work_activities_extension.json")
