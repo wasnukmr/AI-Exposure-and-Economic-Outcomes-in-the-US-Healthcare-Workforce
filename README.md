@@ -2,7 +2,11 @@
 
 ECON 3001 research project.
 
-## Current analysis
+## Course-facing revision (December 2, 2026)
+- [Instructor feedback revision: conventional OLS and variance diagnostics](reports/INSTRUCTOR_FEEDBACK_REVISION.md)
+- [Interactive research website](https://wasnukmr.github.io/AI-Exposure-and-Economic-Outcomes-in-the-US-Healthcare-Workforce/)
+
+## Historical analysis and source data
 - [Revised project report](reports/FINAL_PROJECT.md)
 - [Validated v2 data and models](data/processed/healthcare_workforce_v2.json)
 - [Classification audit](data/reference/healthcare_soc_crosswalk_review.json)
@@ -18,4 +22,4 @@ Education controls substantially reduce the exposure-wage coefficient. Adding AI
 
 Original workbooks and the historical exact-code export are retained. [Historical report](reports/BASELINE_EXACT_CODE_REPORT.md) and [original validation](reports/VALIDATION.md) document the prior 52-match baseline; use v2 for new analysis and the future website.
 
-Website work is paused. Confirm the course rubric, group details, and exact API requirement before submission.
+The website includes the instructor-feedback revision; the original reports and exports are retained as historical reproducibility records. Confirm the course rubric, group details, and exact API requirement before submission.
