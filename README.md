@@ -4,7 +4,7 @@ ECON 3001 research project.
 
 ## Presentation demo
 - [Launch the guided interactive demo](https://wasnukmr.github.io/AI-Exposure-and-Economic-Outcomes-in-the-US-Healthcare-Workforce/demo.html)
-- Eight chapters with keyboard controls, full-screen mode (where supported), reduced-motion option and embedded validated data. The demo is a snapshot of the current data; refresh it when the source data change.
+- Ten chapters with keyboard controls, full-screen mode (where supported), reduced-motion option and embedded validated data. The demo is a snapshot of the current data; refresh it when the source data change.
 
 ## Course-facing revision (December 2, 2026)
 - [Instructor feedback revision: conventional OLS and variance diagnostics](reports/INSTRUCTOR_FEEDBACK_REVISION.md)
