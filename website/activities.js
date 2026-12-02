@@ -15,7 +15,7 @@ async function loadActivities(){
     };
     select.addEventListener('change',renderProfile);renderProfile();
     const tbody=document.getElementById('activity-models');
-    for(const [name,m] of Object.entries(extension.models)){const tr=document.createElement('tr');for(const value of [name,m.adjusted_r_squared.toFixed(3),m.loocv_rmse.toFixed(3)]){const td=document.createElement('td');td.textContent=value;tr.append(td);}tbody.append(tr);}
+    for(const [name,m] of Object.entries(window.courseReporting.extension)){const tr=document.createElement('tr');for(const value of [name,m.r_squared.toFixed(3),m.heteroskedasticity.p_value.toFixed(3),m.loocv_rmse.toFixed(3)]){const td=document.createElement('td');td.textContent=value;tr.append(td);}tbody.append(tr);}
     const baseline=extension.models['Education + group'].loocv_rmse,added=extension.models['Education + group + activities'].loocv_rmse;
     document.getElementById('activity-result').textContent=`The education-and-group benchmark has an error of ${baseline.toFixed(3)} log-wage units. Adding the four activities ${added<baseline?'reduces':'increases'} this to ${added.toFixed(3)}. These new data enrich the occupation profiles, but ${added<baseline?'the improvement needs external validation':'do not improve held-out wage prediction in this sample'}.`;
   }catch(e){document.getElementById('activity-result').textContent='The activity extension could not be loaded. '+e.message;select.disabled=true;}
