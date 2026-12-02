@@ -4,7 +4,10 @@ ECON 3001 research project.
 
 ## Presentation demo
 - [Launch the guided interactive demo](https://wasnukmr.github.io/AI-Exposure-and-Economic-Outcomes-in-the-US-Healthcare-Workforce/demo.html)
-- Ten chapters with keyboard controls, full-screen mode (where supported), reduced-motion option and embedded validated data. The demo is a snapshot of the current data; refresh it when the source data change.
+- Eleven chapters with keyboard controls, full-screen mode (where supported), reduced-motion option and embedded validated data. The demo is a snapshot of the current data; refresh it when the source data change.
+
+## Interactive governance scenario
+- [Risk and human oversight calculator](https://wasnukmr.github.io/AI-Exposure-and-Economic-Outcomes-in-the-US-Healthcare-Workforce/#risk) — scenario-based ordinal risk prioritization, specific failure modes, accountability, safeguards and illustrative review-time trade-off. Not a validated clinical risk assessment or deployment approval. Inspired by NIST AI RMF and WHO health AI ethics guidance; all default ratings and thresholds are project-created assumptions.
 
 ## Course-facing revision (December 2, 2026)
 - [Instructor feedback revision: conventional OLS and variance diagnostics](reports/INSTRUCTOR_FEEDBACK_REVISION.md)
