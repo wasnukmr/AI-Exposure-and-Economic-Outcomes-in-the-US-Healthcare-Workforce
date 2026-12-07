@@ -3,6 +3,7 @@
 ECON 3001 research project.
 
 ## Presentation demo
+- [UC-themed showcase site](https://wasnukmr.github.io/AI-Exposure-and-Economic-Outcomes-in-the-US-Healthcare-Workforce/showcase/): plain-English explainer, data dictionary, interactive chart and team.
 - [Launch the guided interactive demo](https://wasnukmr.github.io/AI-Exposure-and-Economic-Outcomes-in-the-US-Healthcare-Workforce/demo.html)
 - Eleven chapters with keyboard controls, full-screen mode (where supported), reduced-motion option and embedded validated data. The demo is a snapshot of the current data; refresh it when the source data change.
 
